@@ -1,0 +1,358 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #fce4ec, #f8e8ff);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.card, .success {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 35px 28px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(190, 100, 140, 0.15);
+    border: 1px solid white;
+    animation: appear 0.5s ease;
+}
+
+.top-icon, .success-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #bd7898;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.progress {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.progress span {
+    font-size: 10px;
+    color: #bd7898;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    height: 5px;
+    background: #f5dce8;
+    border-radius: 10px;
+    margin-top: 9px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 33.33%;
+    height: 100%;
+    background: #e58bb2;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+h1 {
+    font-size: 23px;
+    color: #77445e;
+    margin-bottom: 25px;
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.option-btn {
+    padding: 12px 25px;
+    border: 1px solid #edb7ce;
+    border-radius: 30px;
+    background: white;
+    color: #bd668d;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.option-btn:hover, .option-btn.selected {
+    background: #e58bb2;
+    color: white;
+}
+
+textarea {
+    width: 100%;
+    min-height: 110px;
+    resize: vertical;
+    border: 1px solid #f0c7d9;
+    outline: none;
+    border-radius: 15px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 13px;
+    background: #fffafd;
+    color: #77445e;
+    margin-bottom: 20px;
+}
+
+textarea:focus {
+    border-color: #dc8eae;
+    box-shadow: 0 0 0 3px #fce7f0;
+}
+
+.next-btn {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #e58bb2, #c98bdc);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px #e9c3d6;
+}
+
+.footer {
+    color: #c28ca6;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+.success p {
+    color: #a66b89;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .card, .success {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
+
+
+
+.heloo{
+   padding-top: 50px;
+   padding-left: 50px;
+   margin: auto;
+
+   height:390px;
+   width: 100vw;
+   background-repeat: no-repeat;
+   /* background-position: center; */
+   background:linear-gradient(rgb(248, 210, 217),rgb(249, 103, 249),rgb(102, 202, 241),rgb(247, 199, 111));
+   background-image:url("");}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe0ed, #f9c5e0, #fce4ec);
+}
+
+.love-card {
+    width: 80%;
+    max-width: 500px;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid white;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(214, 80, 140, 0.2);
+    animation: appear 1s ease;
+}
+
+.love-card h1 {
+    color: #d63384;
+    font-size: 30px;
+}
+
+.love-card h2 {
+    color: #e75491;
+}
+
+.love-card p {
+    color: #80516b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hearts {
+    font-size: 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+
+
+
+.no-card {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5KjchWWUqy7wclfPDxFaLfUUEnb9mivjsfI96Y09cEg&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+.no-card h1,
+.no-card h2,
+.no-card p {
+    color: white;
+    margin: 15px;
+}
+
+
+
+
+
+
+/* ALL BUTTONS - COMMON STYLE */
+
+.love-card button,
+.no-card button {
+    padding: 13px 32px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        135deg,
+        #ff8fab,
+        #ff5caa,
+        #e879f9
+    );
+
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(255, 92, 170, 0.3),
+        0 0 10px rgba(255, 143, 171, 0.2);
+
+    transition: all 0.35s ease;
+    animation: buttonGlow 2.5s infinite alternate;
+}
+
+/* HOVER ANIMATION */
+
+.love-card button:hover,
+.no-card button:hover {
+    transform: translateY(-4px) scale(1.04);
+
+    background: linear-gradient(
+        135deg,
+        #e879f9,
+        #ff5caa,
+        #ff8fab
+    );
+
+    box-shadow:
+        0 10px 25px rgba(255, 92, 170, 0.45),
+        0 0 20px rgba(232, 121, 249, 0.4);
+}
+
+/* CLICK EFFECT */
+
+.love-card button:active,
+.no-card button:active {
+    transform: scale(0.95);
+}
+
+/* GLOW ANIMATION */
+
+@keyframes buttonGlow {
+
+    from {
+        box-shadow: 0 5px 15px rgba(255, 92, 170, 0.25);
+    }
+
+    to {
+        box-shadow: 0 5px 22px rgba(232, 121, 249, 0.55);
+    }
+
+}
